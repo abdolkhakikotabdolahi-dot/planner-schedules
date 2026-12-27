@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>برنامه علی جان‌نثاری‌لادانی — 052</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    padding: 24px;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  h1 { font-size: 22px; margin: 0 0 8px 0; }
+  h3 { font-size: 16px; margin: 24px 0 12px 0; color: #1e293b; border-bottom: 2px solid #cbd5e1; padding-bottom: 6px; }
+  .header {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 16px;
+  }
+  .header .name { font-size: 24px; font-weight: bold; color: #0e7490; margin: 8px 0; }
+  .header .term { font-size: 14px; color: #64748b; }
+  .section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 16px;
+    overflow-x: auto;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  .schedule-table { table-layout: fixed; min-width: 1800px; }
+  .schedule-table th {
+    border: 1px solid #cbd5e1;
+    background: #f1f5f9;
+    padding: 6px;
+    font-size: 13px;
+    text-align: center;
+  }
+  .schedule-table th .time {
+    font-size: 10px;
+    color: #475569;
+    font-weight: normal;
+    white-space: nowrap;
+  }
+  .schedule-table td {
+    border: 1px solid #cbd5e1;
+    padding: 4px;
+    vertical-align: top;
+    height: 80px;
+  }
+  .schedule-table td.day-cell {
+    background: #f8fafc;
+    font-weight: bold;
+    text-align: center;
+    width: 80px;
+    vertical-align: middle;
+  }
+  .schedule-table td.empty { background: #fff; }
+  .schedule-table td.filled { background: #fefce8; }
+  .schedule-table td.conflict-cell { background: #fee2e2; border-color: #f87171; }
+  .class-item { padding: 4px 6px; border-radius: 4px; font-size: 12px; }
+  .class-item + .class-item { margin-top: 4px; }
+  .class-item.conflict { background: #fff; border: 1px solid #f87171; }
+  .class-item.formal { opacity: 0.4; text-decoration: line-through; }
+  .class-title { font-weight: bold; color: #1e293b; font-size: 13px; }
+  .class-meta { color: #475569; font-size: 11px; margin-top: 2px; }
+  .class-loc { color: #64748b; font-size: 11px; margin-top: 2px; }
+  .formal-badge { font-size: 10px; background: #e2e8f0; padding: 1px 4px; border-radius: 3px; text-decoration: none; display: inline-block; }
+  .courses-table th {
+    border: 1px solid #cbd5e1;
+    background: #f1f5f9;
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+  }
+  .courses-table td {
+    border: 1px solid #e2e8f0;
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+  }
+  .courses-table tr.even { background: #f8fafc; }
+  .mono { font-family: monospace; direction: ltr; }
+  .conflict-banner {
+    background: #fef3c7;
+    border: 1px solid #fbbf24;
+    color: #78350f;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+  .footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.9;
+  }
+  @media print {
+    body { background: #fff; padding: 8px; }
+    .section, .header { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>برنامه هفتگی استاد</h1>
+    <div class="name">علی جان‌نثاری‌لادانی</div>
+    <div class="term">نیمسال 052 — نیمسال دوم 1405-1406</div>
+  </div>
+  
+  <div class="section">
+    <h3>جدول هفتگی</h3>
+    <table class="schedule-table">
+      <thead><tr><th>روز / جلسه</th><th><div>۱</div><div class="time">7:30-8:30</div></th><th><div>۲</div><div class="time">8:30-9:30</div></th><th><div>۳</div><div class="time">9:30-10:30</div></th><th><div>۴</div><div class="time">10:30-11:30</div></th><th><div>۵</div><div class="time">11:30-12:30</div></th><th><div>۶</div><div class="time">12:30-13:30</div></th><th><div>۷</div><div class="time">13:30-14:30</div></th><th><div>۸</div><div class="time">14:30-15:30</div></th><th><div>۹</div><div class="time">15:30-16:30</div></th><th><div>۱۰</div><div class="time">16:30-17:30</div></th><th><div>۱۱</div><div class="time">17:30-18:30</div></th><th><div>۱۲</div><div class="time">18:30-19:30</div></th><th><div>۱۳</div><div class="time">19:30-20:30</div></th><th><div>۱۴</div><div class="time">20:30-21:30</div></th><th><div>۱۵</div><div class="time">21:30-22:00</div></th></tr></thead>
+      <tbody><tr><td class="day-cell">شنبه</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr><tr><td class="day-cell">یکشنبه</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr><tr><td class="day-cell">دوشنبه</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td colspan="4" class="filled">
+          <div class="class-item  ">
+            <div class="class-title">نقشه کشی تاسیسات 1 گ2</div>
+            <div class="class-meta">حرارت مرکزی و تهویه مطبوع — ت۱</div>
+            <div class="class-loc">📍 7 بلوک ب</div>
+          </div>
+        </td><td class="empty"></td></tr><tr><td class="day-cell">سه‌شنبه</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr><tr><td class="day-cell">چهارشنبه</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr><tr><td class="day-cell">پنجشنبه</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr></tbody>
+    </table>
+  </div>
+  
+      <div class="section">
+        <h3>مشخصات دروس</h3>
+        <table class="courses-table">
+          <thead>
+            <tr><th>عنوان</th><th>کد</th><th>واحد</th><th>رشته</th><th>ترم</th><th>گروه</th><th>مکان</th><th>تاریخ آزمون</th><th>جلسه</th></tr>
+          </thead>
+          <tbody>
+      <tr class="even">
+        <td>نقشه کشی تاسیسات 1 گ2</td>
+        <td class="mono">۳۱۴۱۸۰۳</td>
+        <td>۲</td>
+        <td>حرارت مرکزی و تهویه مطبوع</td>
+        <td>۱</td>
+        <td class="mono">۳۱۴۱۸۰۳۰۰۱</td>
+        <td>7 بلوک ب</td>
+        <td class="mono">—</td>
+        <td>—</td>
+      </tr>
+    </tbody>
+        </table>
+      </div>
+    
+  
+  <div class="footer">
+    <div>توسّط <strong style="color:#0e7490;">داده کاوان هوشمند</strong> — سامانه برنامه‌ریزی درسی</div>
+    <div style="direction:ltr;font-family:monospace;font-size:11px;color:#94a3b8;margin-top:4px;">planner.smartdadehkavan.ir</div>
+  </div>
+</body>
+</html>
